@@ -1,4 +1,4 @@
-# 🔍 AI Truth Engine v2.0
+#  AI Truth Engine v2.0
 
 **A Multimodal Generative AI System for Detecting Deepfakes and Digital Misinformation**
 
@@ -6,17 +6,17 @@ Built for the **ET GenAI Hackathon — Round 2**
 
 ---
 
-## 🚀 What it does
+##  What it does
 
 AI Truth Engine analyzes digital content across **5 modalities** and tells you if it's fake:
 
 | Modality | What it detects |
 |----------|----------------|
-| 🖼️ Image | Deepfake faces, GAN-generated images, EXIF tampering |
-| 🎥 Video | Frame-level manipulation, lip-sync mismatch, identity flickering |
-| 🎵 Audio | Synthetic speech, voice cloning, splice artifacts |
-| 📝 Text | AI-generated text, misinformation signals |
-| 📄 Document | Forged PDFs, metadata tampering |
+|  Image | Deepfake faces, GAN-generated images, EXIF tampering |
+|  Video | Frame-level manipulation, lip-sync mismatch, identity flickering |
+|  Audio | Synthetic speech, voice cloning, splice artifacts |
+|  Text | AI-generated text, misinformation signals |
+|  Document | Forged PDFs, metadata tampering |
 
 **Output:** Authenticity Score (0–100) + Risk Level + LLM Explanation + GradCAM Heatmap
 
@@ -65,7 +65,7 @@ ai-truth-engine/
 
 ---
 
-## ⚡ Quick Start (Local)
+## Quick Start (Local)
 
 ### Prerequisites
 - Python 3.11+
@@ -104,7 +104,7 @@ npm start
 
 ---
 
-## 🐳 Docker Deployment
+##  Docker Deployment
 
 ```bash
 # Run everything with one command
@@ -140,7 +140,7 @@ curl -X POST http://localhost:8000/api/v1/analyze/text \
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -154,7 +154,7 @@ curl -X POST http://localhost:8000/api/v1/analyze/text \
 
 ---
 
-## 📊 Model Status
+##  Model Status
 
 | Model | Status | Notes |
 |-------|--------|-------|
@@ -169,10 +169,16 @@ curl -X POST http://localhost:8000/api/v1/analyze/text \
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 Pull requests welcome. For major changes, open an issue first.
 
 ---
 
-## 📄 License
+##  License
 MIT
+
+Developer Info:-
+
+Institution: Chandigarh University
+Developers: Ayush Yadav, Vivek kumar, Arunangshu Roy
+Team : Nexus
