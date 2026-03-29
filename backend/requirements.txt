@@ -1,0 +1,56 @@
+# AI Truth Engine — Backend Dependencies
+
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ML / Deep Learning
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+transformers==4.41.0
+efficientnet-pytorch==0.7.1
+pytorch-grad-cam==1.5.0
+
+# Audio
+librosa==0.10.2
+soundfile==0.12.1
+
+# Computer Vision
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+
+# Vector Database
+faiss-cpu==1.8.0
+qdrant-client==1.9.1
+
+# LLM & NLP
+accelerate==0.30.1
+bitsandbytes==0.43.1    # 4-bit quantization
+sentencepiece==0.2.0
+protobuf==4.25.3
+
+# Document Analysis
+python-docx==1.1.0
+PyMuPDF==1.24.2         # PDF forensics
+layoutparser==0.3.4     # Document layout analysis
+
+# Task Queue
+celery==5.4.0
+redis==5.0.4
+
+# Storage
+boto3==1.34.0           # S3 for heatmap storage (or use local)
+
+# Utils
+pydantic==2.7.1
+python-dotenv==1.0.1
+aiofiles==23.2.1
+numpy==1.26.4
+scipy==1.13.0
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0
